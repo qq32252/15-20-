@@ -1,0 +1,12 @@
+[
+  {"id":1, "name":"Алтай", "price":3500, "img":"img/bg.jpg"},
+  {"id":2, "name":"Байкал", "price":4500, "img":"img/baikal.jpg"},
+  {"id":3, "name":"Камчатка", "price":9500, "img":"img/kam.jpg"},
+  {"id":4, "name":"Карелия", "price":2500, "img":"img/kar.jpg"},
+  {"id":5, "name":"Дагестан", "price":3000, "img":"img/dag.jpg"},
+  {"id":6, "name":"Эльбрус", "price":5000, "img":"img/elb.jpg"},
+  {"id":7, "name":"Сахалин", "price":8500, "img":"img/sah.jpg"},
+  {"id":8, "name":"Крым", "price":4000, "img":"img/crimea.jpg"},
+  {"id":9, "name":"Сочи", "price":3800, "img":"img/sochi.jpg"},
+  {"id":10, "name":"Урал", "price":2800, "img":"img/ural.jpg"}
+]

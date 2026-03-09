@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+#dragItem, #dropZone, #pointerBox, #touchBox {
+    width: 200px;
+    height: 80px;
+    border: 2px dashed black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+#dropZone {
+    background-color: #f0f0f0;
+}
